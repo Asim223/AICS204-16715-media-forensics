@@ -27,7 +27,7 @@ screenshots/            numbered screenshots (16715_Sxx_*.png)
 ## How to reproduce
 ```bash
 # Workstation: copy evidence to the server over SSH
-scp casefiles.zip asim@192.168.36.138:~/
+scp casefiles.zip user@Server-IP:~/
 # Server
 unzip casefiles.zip -d AICS204 && cd AICS204
 python3 -m venv .venv && source .venv/bin/activate && pip install -r requirements.txt
